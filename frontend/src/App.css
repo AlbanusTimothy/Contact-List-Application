@@ -1,0 +1,184 @@
+
+/* Main heading */
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 25px;
+}
+
+/* Contact form */
+form {
+    background: #ffffff;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+form div {
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+form input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Create / Update button */
+form button {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #1d4ed8;
+}
+
+/* Contact list container */
+table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Table heading */
+th {
+    background: #1e293b;
+    color: white;
+    padding: 17px 20px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Table cells */
+td {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Table buttons */
+table button {
+    padding: 9px 15px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Update button */
+table button:first-child {
+    background: #16a34a;
+}
+
+table button:first-child:hover {
+    background: #15803d;
+}
+
+/* Delete button */
+table button:last-child {
+    background: #dc2626;
+}
+
+table button:last-child:hover {
+    background: #b91c1c;
+}
+
+/* Responsive design */
+@media (max-width: 650px) {
+    #root {
+        padding: 25px 12px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th, td {
+        padding: 13px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+}
+
+
+
+/* Create New Contact Button */
+.create-contact-btn {
+    display: block;
+    margin: 25px auto;
+    padding: 13px 24px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+.create-contact-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.3);
+}
+
+.create-contact-btn:active {
+    transform: translateY(0);
+}
